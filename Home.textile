@@ -1,0 +1,131 @@
+Repositorio
+
+---Recursividad Fibonacci
+
+            _*Fibonacci java*_
+
+Los métodos para solucionar problemas recursivos tienen varios elementos en común. Cuando se hace una llamada
+a un método recursivo para resolver un problema, el método en realidad es capaz de resolver sólo el (los)
+caso(s) más simple(s), o caso(s) base. Si se hace la llamada al método con un caso base, el método devuelve un
+resultado. Si se hace la llamada al método con un problema más complejo, el método comúnmente divide el
+problema en dos piezas conceptuales: una pieza que el método sabe cómo resolver y otra pieza que no sabe cómo
+resolver. Para que la recursividad sea factible, esta última pieza debe ser similar al problema original, pero una
+versión ligeramente más sencilla o simple del mismo.
+-------------------------------------------------------------------------------------------------
+                          *CODIGO JAVA*
+public class CalculoFactorial
+5 {
+6 // declaración recursiva del método factorial
+7 public long factorial( long numero )
+8 {
+9 if ( numero <= 1 ) // evalúa el caso base
+10 return 1; // casos base: 0! = 1 y 1! = 1
+11 else // paso recursivo
+12 return numero * factorial( numero - 1 );
+13 } // fin del método factorial
+14
+15 // imprime factoriales para los valores del 0 al 10
+16 public void mostrarFactoriales()
+17 {
+18 // calcula los factoriales del 0 al 10
+19 for ( int contador = 0; contador <= 10; contador++ )
+20 System.out.printf( "%d! = %d\n", contador, factorial( contador ) );
+21 } // fin del método mostrarFactoriales
+22 } // fin de la clase CalculoFactorial
+
+public class PruebaFactorial
+{
+6 // calcula los factoriales del 0 al 10
+7 public static void main( String args[] )
+8 {
+9 CalculoFactorial calculoFactorial = new CalculoFactorial();
+10 calculoFactorial.mostrarFactoriales();
+11 } // fin del método main
+12 } // fin de la clase PruebaFactorial
+
+
+-------------------------------------------------------------------------------------------------
+
+
+
+      _*Fibonacci Phyton*_
+
+
+En matemáticas, la sucesión de Fibonacci (a veces llamada erróneamente serie de Fibonacci) es la siguiente sucesión infinita de números naturales: 0,1,1,2,3,5,8,13,21,34,55,89,144,233,377,610,987,1597
+
+La sucesión comienza con los números 0 y 1, y a partir de estos, «cada término es la suma de los dos anteriores», es la relación de recurrencia que la define.
+
+A los elementos de esta sucesión se les llama números de Fibonacci. Esta sucesión fue descrita en Europa por Leonardo de Pisa, matemático italiano del siglo XIII también conocido como Fibonacci.
+
+Tiene numerosas aplicaciones en ciencias de la computación, matemáticas y teoría de juegos. También aparece en configuraciones biológicas, como por ejemplo en las ramas de los árboles, en la disposición de las hojas en el tallo, en las flores de alcachofas y girasoles, en las inflorescencias del brécol romanesco y en la configuración de las piñas de las coníferas.
+
+                       *CODIGO PHYTON*
+
+
+def fib(n):
+    a, b = 0,1
+    while a < n:
+        print(a, end=' ')
+        a, b = b, a+b
+    print()
+fib(1000)
+
+-----------------------------------------------------------------------------------------------------------------------
+                          *RECURSIVIDAD*
+
+                        
+En las secciones anteriores estudiamos los métodos factorial y fibonacci, que pueden implementarse fácilmente,
+ya sea en forma recursiva o iterativa. En esta sección compararemos los dos métodos, y veremos por qué
+le convendría al programador elegir un método en vez del otro, en una situación específi ca.
+
+-----------------------------------------------------------------------------------------------------------------------
+
+                   _*Codigo java*_
+public long factorial( long numero )
+8 {
+9 long resultado = 1;
+10
+11 // declaración iterativa del método factorial
+12 for ( long i = numero; i >= 1; i-- )
+13 resultado *= i;
+14
+15 return resultado;
+16 } // fin del método factorial
+17
+18 // muestra los factoriales para los valores del 0 al 10
+19 public void mostrarFactoriales()
+20 {
+21 // calcula los factoriales del 0 al 10
+22 for ( int contador = 0; contador <= 10; contador++ )
+23 System.out.printf( "%d! = %d\n", contador, factorial( contador ) );
+24 } // fin del método mostrarFactoriales
+25 } // fin de la clase CalculoFactorial
+1 // Fig. 15.11: PruebaFactorial.java
+2 // Prueba del método factorial iterativo.
+3
+4 public class PruebaFactorial
+5 {
+6 // calcula los factoriales del 0 al 10
+7 public static void main( String args[] )
+8 {
+9 CalculoFactorial calculoFactorial = new CalculoFactorial();
+10 calculoFactorial.mostrarFactoriales();
+11 } // fin de main
+12 } // fin de la clase PruebaFactorial
+
+
+
+ 
+-----------------------------------------------------------------------------------------------------------------------
+
+
+_*Codigo Phyton*_
+
+def factorial(n):
+    if n == 0:
+        return 1
+    else:
+        return n * factorial(n-1)
+-----------------------------------------------------------------------------------------------------------------------
+
+
