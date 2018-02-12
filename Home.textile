@@ -44,6 +44,8 @@ public class PruebaFactorial
 12 } // fin de la clase PruebaFactorial
 
 
+"IMAGEN":https://photos-6.dropbox.com/t/2/AAB-sSfucwb9O4B8wQCi_0bRTwqxiFmmOw6AbSAeHEw8rw/12/670777937/png/32x32/1/_/1/2/factorial%20java.png/ENjnvr0FGFMgBygH/qbTLV0ekOwhzK3ELDR08d7j_ph3Il1VlEZmNRqOqZx8?preserve_transparency=1&size=32x32&size_mode=5
+
 -------------------------------------------------------------------------------------------------
 
 
@@ -70,6 +72,8 @@ def fib(n):
     print()
 fib(1000)
 
+
+"IMAGEN":https://photos-3.dropbox.com/t/2/AAAaISjGo7lwUDE6a1kOw4qS3a-1knvmEhK_actlyEDNgg/12/670777937/png/32x32/1/_/1/2/fibonacci%20phyton.png/ENjnvr0FGFYgBygH/H0ZrzyAp6x7UDYG2-zv9pgiHTZrCZllSuHDW-gps7RM?preserve_transparency=1&size=1280x960&size_mode=3
 -----------------------------------------------------------------------------------------------------------------------
                           *RECURSIVIDAD*
 
@@ -82,50 +86,103 @@ le convendría al programador elegir un método en vez del otro, en una situaci�
 
                    _*Codigo java*_
 public long factorial( long numero )
-8 {
-9 long resultado = 1;
-10
-11 // declaración iterativa del método factorial
-12 for ( long i = numero; i >= 1; i-- )
-13 resultado *= i;
-14
-15 return resultado;
-16 } // fin del método factorial
-17
-18 // muestra los factoriales para los valores del 0 al 10
-19 public void mostrarFactoriales()
-20 {
-21 // calcula los factoriales del 0 al 10
-22 for ( int contador = 0; contador <= 10; contador++ )
-23 System.out.printf( "%d! = %d\n", contador, factorial( contador ) );
-24 } // fin del método mostrarFactoriales
-25 } // fin de la clase CalculoFactorial
-1 // Fig. 15.11: PruebaFactorial.java
-2 // Prueba del método factorial iterativo.
-3
-4 public class PruebaFactorial
-5 {
-6 // calcula los factoriales del 0 al 10
-7 public static void main( String args[] )
-8 {
-9 CalculoFactorial calculoFactorial = new CalculoFactorial();
-10 calculoFactorial.mostrarFactoriales();
-11 } // fin de main
-12 } // fin de la clase PruebaFactorial
+ {
+ long resultado = 1;
+
+ // declaración iterativa del método factorial
+ for ( long i = numero; i >= 1; i-- )
+ resultado *= i;
+
+ return resultado;
+ } // fin del método factorial
+
+ // muestra los factoriales para los valores del 0 al 10
+ public void mostrarFactoriales()
+ {
+ // calcula los factoriales del 0 al 10
+ for ( int contador = 0; contador <= 10; contador++ )
+ System.out.printf( "%d! = %d\n", contador, factorial( contador ) );
+ } // fin del método mostrarFactoriales
+ } // fin de la clase CalculoFactorial
+ // Fig. 15.11: PruebaFactorial.java
+ // Prueba del método factorial iterativo.
+
+ public class PruebaFactorial
+ {
+ // calcula los factoriales del 0 al 10
+ public static void main( String args[] )
+ {
+ CalculoFactorial calculoFactorial = new CalculoFactorial();
+ calculoFactorial.mostrarFactoriales();
+ } // fin de main
+ } // fin de la clase PruebaFactorial
 
 
 
- 
+ "IMAGEN":https://photos-4.dropbox.com/t/2/AABCDLFuG2tyQkNJzE2n3v-9wSbLfQHqK3eMknZKHRugzw/12/670777937/png/32x32/1/_/1/2/factorial%20java.png/ENjnvr0FGFUgBygH/qbTLV0ekOwhzK3ELDR08d7j_ph3Il1VlEZmNRqOqZx8?preserve_transparency=1&size=32x32&size_mode=5
 -----------------------------------------------------------------------------------------------------------------------
 
 
 _*Codigo Phyton*_
 
-def factorial(n):
-    if n == 0:
-        return 1
-    else:
-        return n * factorial(n-1)
------------------------------------------------------------------------------------------------------------------------
+def factorial(x,n):
+ if(n>0):
+  x=factorial(x,n-1)
+  x=x*n
+ else:
+  x=1
+ return x
+n=int(input("ingresa un numero  \n"))
+x=1
+x=factorial(x,n)
+print (x)
 
+
+"IMAGEN":https://photos-3.dropbox.com/t/2/AAB0AvMTCbQDq097YnOGbNMSnbxLhc_AqRpZK6cM75hp5Q/12/670777937/png/32x32/1/_/1/2/factorial%20phyton.png/ENjnvr0FGFggBygH/quUPd4UT8uV9TjOlf5TF-n_J5T-9mfTnGmbr3oft7WU?preserve_transparency=1&size=32x32&size_mode=5
+----------------------------------------------------------------------------------------------------------------------
+
+         *ARREGLOS*
+
+Los arreglos multidimensionalesde dos dimensiones se utilizan con frecuencia para representar tablas de valores, las cuales consisten en información ordenada en ﬁ las y columnas. Para identiﬁ car un elemento especíﬁ co de una tabla, debemos especiﬁ car dos subíndices. Por convención, el primero identiﬁ ca la ﬁ la del elemento y el segundo su columna. Los arreglos que requieren dos subíndices para identiﬁ car un elemento especíﬁ co se llaman arre- glos bidimensionales (los arreglos multidimensionales pueden tener más de dos dimensiones). 
+----------------------------------------------------------------------------------------------------------------------
+
+_*JAVA*_
+
+
+import javax.swing.JOptionPane;
+
+/**
+*
+* @author Rocken
+*/
+
+public class Tablas_de_Multiplicar {
+
+public static void main(String[] args) {
+int i;
+int resultado;
+int num;
+num=Integer.parseInt(JOptionPane.showInputDialog(“¿Qué tabla de multiplicar deseas?”));
+System.out.println(“Tabla del ” + num);
+System.out.println(“—————–“);
+
+for (i=1; i<11; i++){
+resultado =i*num;
+System.out.println(num + " X "+i+" = "+resultado);
+}
+}
+}
+
+"IMAGEN":https://photos-6.dropbox.com/t/2/AABDEmUmPivkUUtyPjUl5CXU2BjFQHTCDXF1Usi7CFUiaA/12/670777937/png/32x32/1/_/1/2/multiplica%20java.png/ENjnvr0FGFIgBygH/DprUgJEs9h0ww889vW2R-7syGwnUHOtwPfL7phmd9Xs?preserve_transparency=1&size=32x32&size_mode=5
+----------------------------------------------------------------------------------------------------------------------
+_*PHYTON*_
+
+num = int(input("Número a multiplicar"))
+ 
+rango = range(1,11)
+for element in rango:
+	product = num * element
+print (num, '*', element, "=", product)
+
+"IMAGEN":https://photos-6.dropbox.com/t/2/AABnUCNpxuTxu9ACgBvLuQFYqmSvQe7yNNSEbIvlGT-xvA/12/670777937/png/32x32/1/_/1/2/MULTIPLICAR%20PHYTON.png/ENjnvr0FGFkgBygH/Q8SMK6JhSaM_GyKAZtpWWUbckwyM9OpcUfzrbRh2NAs?preserve_transparency=1&size=32x32&size_mode=5
 
